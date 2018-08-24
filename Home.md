@@ -1,1 +1,10 @@
-Welcome to the PIP wiki!
+Welcome to the (PIP) wiki (still under development)!
+
+The (PIP) code is for performing numerical simulation of hydrodynamic (HD), magnetohydrodynamic (MHD) and partially-ionised two-fluid (PIP) equations. 
+
+
+***
+
+* Partially ionised
+
+The partially ionised solver is to investigate the interactions of a neutral fluid, and a charge-neutral ion electron plasma. These fluids are coupled using collisional terms.
