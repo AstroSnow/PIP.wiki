@@ -2,7 +2,7 @@ Welcome to the (PIP) wiki (still under development)!
 
 The (PIP) code is for performing numerical simulation of hydrodynamic (HD), magnetohydrodynamic (MHD) and partially-ionised two-fluid (PIP) equations. 
 
-Key link are in the sidebar ->
+Key link are in the sidebar -------------------------------------------------------------------------------------------->
 
 ***
 
