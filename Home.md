@@ -8,4 +8,6 @@ Key link are in the sidebar ----------------------------------------------------
 
 * Partially ionised
 
-The partially ionised solver is to investigate the interactions of a neutral fluid, and a charge-neutral ion electron plasma. These fluids are coupled using collisional terms.
+The partially ionised solver is to investigate the interactions of a neutral fluid, and a charge-neutral ion electron plasma. These fluids are coupled using collisional terms that include thermal and velocity drift collisions (chosen in the settings file).
+
+Details of the code and equations are available in Hillier et al 2016 (http://adsabs.harvard.edu/abs/2016A%26A...591A.112H).
