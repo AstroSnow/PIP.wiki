@@ -11,6 +11,7 @@
 * **MPI_rot.f90**
 * **Makefile**
 * **main.f90**
+Main control file for the simulation
 * **Matrix_rot.f90**
 * **Model_rot.f90**
 * **PIP_rot.f90**
