@@ -5,6 +5,9 @@ There are several inbuilt boundary conditions that can be called. To describe th
 Inbuild boundary conditions are described below
 
 ### Periodic (flag_bnd(i) = 1)
+
+For all variables, the ghost cells are mapped as follows:
+
 L1=4,
 L2=5,
 R1=1,
