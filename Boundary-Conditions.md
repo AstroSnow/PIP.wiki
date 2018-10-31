@@ -7,5 +7,5 @@ Inbuild boundary conditions are described below
 ### Periodic (flag_bnd(i) = 1)
 L1=4,
 L2=5,
-R1=2,
-R2=1.
+R1=1,
+R2=2.
