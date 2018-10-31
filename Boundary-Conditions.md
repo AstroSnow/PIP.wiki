@@ -9,6 +9,45 @@ Inbuild boundary conditions are described below
 For all variables, the ghost cells are mapped as follows:
 
 L1=4,
+
 L2=5,
+
 R1=1,
+
 R2=2.
+
+### Symmetric or free2 (flag_bnd(i) = 2)
+
+Variables are reflected across the boundary. Velocity and magnetic field components through the boundary are reversed, i.e., 
+
+rho(L1)=rho(2)
+
+rho(L2)=rho(1)
+
+vx(L1)=-vx(2)
+
+vx(L2)=-vx(1)
+
+vy(L1)=vy(2)
+
+vy(L2)=vy(1)
+
+vz(L1)=vz(2)
+
+vz(L2)=vz(1)
+
+Pr(L1)=Pr(2)
+
+Pr(L2)=Pr(1)
+
+Bx(L1)=-Bx(2)
+
+Bx(L2)=-Bx(1)
+
+By(L1)=By(2)
+
+By(L2)=By(1)
+
+Bz(L1)=Bz(2)
+
+Bz(L2)=Bz(1)
