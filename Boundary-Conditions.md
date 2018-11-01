@@ -85,3 +85,37 @@ By(L2)=-By(1)
 Bz(L1)=Bz(2)
 
 Bz(L2)=Bz(1)
+
+### Symmetric3 (flag_bnd(i) = 4)
+
+rho(L1)=rho(2)
+
+rho(L2)=rho(1)
+
+vx(L1)=-vx(2)
+
+vx(L2)=-vx(1)
+
+vy(L1)=-vy(2)
+
+vy(L2)=-vy(1)
+
+vz(L1)=vz(2)
+
+vz(L2)=vz(1)
+
+Pr(L1)=Pr(2)
+
+Pr(L2)=Pr(1)
+
+Bx(L1)=Bx(2)
+
+Bx(L2)=Bx(1)
+
+By(L1)=By(2)
+
+By(L2)=By(1)
+
+Bz(L1)=-Bz(2)
+
+Bz(L2)=-Bz(1)
