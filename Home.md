@@ -17,9 +17,15 @@ Details of the code and equations are available in Hillier et al 2016 (http://ad
 * Required libraries
 
 make
+
 git
+
 openmpi-bin
+
 libopenmpi-dev
+
 libhdf5-dev
+
 libhdf5-openmpi-dev
+
 gfortran
