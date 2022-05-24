@@ -34,7 +34,7 @@ gfortran
 
 ***
 
-*List of publications
+* List of publications
 
 Murtas, Hillier & Snow (2022) _Collisional ionisation and recombination effects on coalescence instability in chromospheric partially ionised plasmas_  https://ui.adsabs.harvard.edu/abs/2022arXiv220511091M/abstract
 
