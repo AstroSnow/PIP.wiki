@@ -8,7 +8,7 @@ If you use the code, please cite Hillier+2016. If you use the ionisation routine
 
 ***
 
-* Partially ionised
+## Partially ionised
 
 The partially ionised solver is to investigate the interactions of a neutral fluid, and a charge-neutral ion electron plasma. These fluids are coupled using collisional terms that include thermal and velocity drift collisions (chosen in the settings file).
 
@@ -16,7 +16,7 @@ Details of the code and equations are available in Hillier et al 2016 (http://ad
 
 ***
 
-* Required libraries
+## Required libraries
 
 make
 
@@ -34,7 +34,19 @@ gfortran
 
 ***
 
-* List of publications
+## HPC libraries
+
+### DIRAC/COSMA7: 
+
+module load gnu_comp/7.3.0
+
+module load openmpi/3.0.1
+
+module load parallel_hdf5/1.10.3
+
+***
+
+## List of publications
 
 Murtas, Hillier & Snow (2022) _Collisional ionisation and recombination effects on coalescence instability in chromospheric partially ionised plasmas_  https://ui.adsabs.harvard.edu/abs/2022arXiv220511091M/abstract
 
