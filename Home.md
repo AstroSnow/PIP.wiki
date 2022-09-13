@@ -44,6 +44,12 @@ module load openmpi/3.0.1
 
 module load parallel_hdf5/1.10.3
 
+### ISCA
+
+module load h5py/2.9.0-foss-2019a
+
+module load foss/2019a
+
 ***
 
 ## List of publications
