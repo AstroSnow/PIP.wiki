@@ -56,6 +56,8 @@ module load cray-hdf5-parallel
 
 module load cpu
 
+_Note:_ when using the module `cray-hdf5-parallel`, the default compiler is `ftn`. The user must have `FC = ftn` in their `Makefile`, and add `DEBUG = -fallow-argument-mismatch -fopenmp` to compile correctly.
+
 ***
 
 ## List of publications
