@@ -60,7 +60,8 @@ module load cpu
 
 ## List of publications
 
-Murtas, Hillier & Snow (2024) _Kink instability of flux ropes in partially-ionised plasmas_https://ui.adsabs.harvard.edu/abs/2024ApJ...977..108M/abstract
+Murtas, Hillier & Snow (2024) _Kink instability of flux ropes in partially-ionised plasmas_
+https://ui.adsabs.harvard.edu/abs/2024ApJ...977..108M/abstract
 
 Murtas, Hillier & Snow (2022) _Collisional ionisation and recombination effects on coalescence instability in chromospheric partially ionised plasmas_  https://ui.adsabs.harvard.edu/abs/2022arXiv220511091M/abstract
 
